@@ -1,0 +1,12 @@
+{
+  "name": "offcoding",
+  "version": "0.1.0",
+  "description": "AI writes the code, hides it, and leaves plain-language comments. You write the code back.",
+  "author": {
+    "name": "iCH-Borovich",
+    "url": "https://github.com/iCH-Borovich"
+  },
+  "repository": "https://github.com/iCH-Borovich/offcoding",
+  "license": "MIT",
+  "keywords": ["learning", "practice", "skills", "coding"]
+}
